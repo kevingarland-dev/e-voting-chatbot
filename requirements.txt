@@ -1,0 +1,22 @@
+# Core dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-dotenv==1.0.0
+requests==2.31.0
+Jinja2==3.1.2
+aiofiles==23.2.1
+
+# Free LLM Options (install only what you need)
+# Option 1: Ollama (recommended - completely free, local)
+# No package needed, just install Ollama from https://ollama.ai
+
+# Option 2: Groq (free tier, very fast)
+groq==0.4.1
+
+# Option 3: Hugging Face (free inference API)
+# requests is already included above
+
+# Option 4: Template-based (no extra packages needed)
+# Already included in the code
+
+
